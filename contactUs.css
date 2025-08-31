@@ -1,0 +1,113 @@
+#logo {
+    height: 50px;
+}
+
+/* Navbar brand customization */
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Navbar link styling */
+.nav-link {
+    font-size: 1.1rem;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link.active {
+    color: #fff;
+    background-color: #4A249D;
+    border-radius: 5px;
+}
+
+.nav-link:hover {
+    color: #ae8ff1;
+    background-color: transparent;
+}
+
+/* Login and Sign Up button styling */
+#login-button,
+#signup-button {
+    color: white;
+    border: 1px solid #ae8ff1;
+    padding: 5px 15px;
+    background-color: #4A249D;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+#login-button:hover,
+#signup-button:hover {
+    background-color: #ae8ff1;
+    color: #fff;
+}
+
+/* Contact Us Section Styling */
+.contact-us {
+    background-color: #d3c3f5;
+    padding: 60px 0;
+}
+
+.contact-us h2 {
+    color: #4A249D;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.contact-us p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #555;
+    text-align: center;
+}
+
+/* Contact Form Styling */
+.contact-us .form-control {
+    border-radius: 5px;
+    border: 1px solid #ae8ff1;
+    padding: 15px;
+}
+
+.contact-us .btn-primary {
+    background-color: #4A249D;
+    border-color: #4A249D;
+    padding: 10px 30px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+}
+
+.contact-us .btn-primary:hover {
+    background-color: #ae8ff1;
+    border-color: #ae8ff1;
+}
+
+/* Contact Info Styling */
+.contact-info h4 {
+    color: #4A249D;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center;
+}
+
+.contact-info i {
+    color: #4A249D;
+    margin-right: 10px;
+}
+
+.contact-info a {
+    color: #4A249D;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}

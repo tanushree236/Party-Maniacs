@@ -1,0 +1,105 @@
+/* General Styles */
+body {
+    padding-top: 56px;
+}
+
+#logo {
+    height: 50px;
+}
+
+/* Navbar brand customization */
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Navbar link styling */
+.nav-link {
+    font-size: 1.1rem;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link.active {
+    color: #fff;
+    background-color: #4A249D;
+    border-radius: 5px;
+}
+
+.nav-link:hover {
+    color: #ae8ff1;
+    background-color: transparent;
+}
+
+/* Login and Sign Up button styling */
+#login-button,
+#signup-button {
+    color: white;
+    border: 1px solid #ae8ff1;
+    padding: 5px 15px;
+    background-color: #4A249D;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+#login-button:hover,
+#signup-button:hover {
+    background-color: #ae8ff1;
+    color: #fff;
+}
+
+/* Hero Image Styles */
+#hero-image {
+    background: url('assets/images/event.png') no-repeat center center;
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#book {
+    margin: 100px;
+    background-color: #d5c6f5;
+}
+
+/* Styling for Cart Section */
+.card {
+    margin-bottom: 30px;
+}
+
+/* Navbar Logo */
+#logo {
+    height: 40px;
+}
+
+/* Button Styles */
+#login-button,
+#signup-button {
+    margin-left: 5px;
+}
+
+/* Input Fields */
+.input-group input {
+    margin-right: 5px;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    #book {
+        margin: 20px 0;
+    }
+
+    .navbar-brand img {
+        height: 30px;
+    }
+}
+
+.text-primary {
+    color: #4A249D !important;
+}
+
+.btn-primary {
+    background-color: #4A249D !important;
+    border: #4A249D;
+}
